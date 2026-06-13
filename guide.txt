@@ -1,0 +1,2 @@
+Firmware.bin is the file for SD card upgrade 
+ESP32-DIV-1.5.6.bin is for using the computer to upgrade.
